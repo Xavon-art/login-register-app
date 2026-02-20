@@ -309,7 +309,3 @@ Feel free to fork this project and submit pull requests for any improvements!
 If you have any questions or need help, feel free to open an issue on GitHub.
 
 ---
-
-**Made with ❤️ using Vanilla Web Technologies**
-
-No frameworks. No dependencies. Just pure, beautiful code. 🎨
